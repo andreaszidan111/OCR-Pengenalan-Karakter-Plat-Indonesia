@@ -1,0 +1,44 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Streamlit secrets (keep .streamlit/config.toml tracked)
+.streamlit/secrets.toml
+
+# Environment files
+.env
+.env.*
+
+# Model caches / weights
+.EasyOCR/
+*.pth
+*.onnx
+
+# Build & distribution
+build/
+dist/
+*.egg-info/
+
+# Logs & temp
+*.log
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+
+app_skenario_md
+preprocessing_skenario_md
+run_skenario_md
